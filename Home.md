@@ -1,0 +1,2 @@
+Welcome to the astro-blog-starter-template wiki!
+"At MC, we turn complex challenges into innovative solutions. We are a forward-thinking agency dedicated to helping brands, creators, and businesses scale their impact in a digital-first world. Driven by data, fueled by creativity, and built on a foundation of collaboration, the MC team works side-by-side with you to elevate your vision and deliver measurable results. Your success is our blueprint."
